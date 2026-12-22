@@ -1,0 +1,30 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+# Spark, Prefect and notebooks
+.runtime/
+.spark-ivy/
+.sparkStaging/
+spark-warehouse/
+artifacts/
+metastore_db/
+derby.log
+.prefect/
+.ipynb_checkpoints/
+*.parquet
+*.log
+# Python and editors
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+
+notebooks/*_local.ipynb
